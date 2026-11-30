@@ -224,3 +224,7 @@ footer.site-footer {
   font-size: 0.8rem;
   color: var(--muted);
 }
+
+/* Home page: slightly smaller text */
+.hero-copy p { font-size: 0.95rem; }
+.hero-copy p.hero-name { font-size: 1.35rem; }
