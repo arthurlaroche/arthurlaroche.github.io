@@ -131,7 +131,6 @@ h1 {
   font-size: 1rem;
   margin: 0 0 14px;
 }
-.hero-copy p { font-size: 0.98rem; }
 .hero-links {
   font-family: Helvetica, Arial, sans-serif;
   font-size: 0.85rem;
@@ -226,5 +225,5 @@ footer.site-footer {
 }
 
 /* Home page: slightly smaller text */
-.hero-copy p { font-size: 0.95rem; }
-.hero-copy p.hero-name { font-size: 1.35rem; }
+.hero-copy p { font-size: 0.9rem; }
+.hero-copy p.hero-name { font-size: 1.05rem; }
