@@ -225,5 +225,5 @@ footer.site-footer {
 }
 
 /* Home page: slightly smaller text */
-.hero-copy p { font-size: 0.9rem; }
-.hero-copy p.hero-name { font-size: 1.05rem; }
+.hero-copy p { font-size: 0.85rem; }
+.hero-copy p.hero-name { font-size: 0.85rem; }
